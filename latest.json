@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "notes": "• Cập nhật ngay trong app\n• Bỏ qua tin quảng cáo [QC] của ngân hàng, tự xóa giao dịch ghi nhầm\n• Nhận diện đi xe chính xác hơn, gộp thông báo chạy nền\n• Chặn hệ thống tắt app\n• VCB: tên người gửi và số dư đúng",
+  "apk": {
+    "arm64-v8a": "DayLog-1.1.0-arm64-v8a.apk",
+    "universal": "DayLog-1.1.0-universal.apk"
+  }
+}
