@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "notes": "• Cập nhật ngay trong app\n• Bỏ qua tin quảng cáo [QC] của ngân hàng, tự xóa giao dịch ghi nhầm\n• Nhận diện đi xe chính xác hơn, gộp thông báo chạy nền\n• Chặn hệ thống tắt app\n• VCB: tên người gửi và số dư đúng",
+  "version": "1.2.0",
+  "notes": "• Chọn ngày cho giao dịch: Hôm nay / Hôm qua / ngày khác\n• Đọc đúng thông báo của nhiều ngân hàng hơn (MB, BIDV, VietinBank, TPBank, VPBank, Agribank, MoMo…)\n• Sổ nợ: tự hỏi khi người nợ chuyển trả tiền\n• Hóa đơn định kỳ tự đánh dấu đã đóng khi ngân hàng báo, không ghi trùng\n• Hoàn tác khi xóa giao dịch, chuyến đi hoặc khoản ghi từ trợ lý\n• Tìm kiếm không dấu và theo số tiền (45k)\n• Dữ liệu an toàn hơn: tự khôi phục khi tệp lỗi, chụp lại trước khi khôi phục\n• Ghi hành trình chính xác hơn, bỏ điểm GPS nhảy\n• Xuất Excel đúng số lớn, sửa nhiều lỗi làm sập app",
   "apk": {
-    "arm64-v8a": "DayLog-1.1.0-arm64-v8a.apk",
-    "universal": "DayLog-1.1.0-universal.apk"
+    "arm64-v8a": "DayLog-1.2.0-arm64-v8a.apk",
+    "universal": "DayLog-1.2.0-universal.apk"
   }
 }
