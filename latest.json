@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
-  "notes": "• Sửa tay số km của chuyến đi khi GPS ghi lệch, ODO xe tự chỉnh theo\n• Tự nối chuyến khi chỉ dừng ngắn (đổ xăng, chờ đèn) thay vì tách đôi\n• Nút “Gộp với chuyến trước” (có hoàn tác)\n• Chuyến tự động không còn hụt km ở đoạn đầu\n• Thời gian chạy / dừng và tốc độ trung bình khi chạy cho từng chuyến\n• Thống kê di chuyển tháng này so với tháng trước\n• Đặt tên địa điểm (Nhà, Công ty…) áp dụng cho cả các chuyến cũ\n• Chi phí nhiên liệu tính thống nhất ở mọi màn hình\n• Thông báo nhẹ tóm tắt khi xong chuyến\n• Không cho đổi tiền tệ của ví đã có giao dịch (tránh sai số dư)",
+  "version": "1.2.3",
+  "notes": "• Tự nhận đi xe nhanh hơn khi đi phố: dừng đèn đỏ, kẹt xe hay GPS chập chờn không làm mất nhận diện\n• Chuyến tự động tính từ chỗ bạn xuất phát, không mất đoạn đầu\n• Sửa tay số km của chuyến đi khi GPS ghi lệch, ODO xe tự chỉnh theo\n• Tự nối chuyến khi chỉ dừng ngắn (đổ xăng, chờ đèn) thay vì tách đôi\n• Nút “Gộp với chuyến trước” (có hoàn tác)\n• Chuyến tự động không còn hụt km ở đoạn đầu\n• Thời gian chạy / dừng và tốc độ trung bình khi chạy cho từng chuyến\n• Thống kê di chuyển tháng này so với tháng trước\n• Đặt tên địa điểm (Nhà, Công ty…) áp dụng cho cả các chuyến cũ\n• Chi phí nhiên liệu tính thống nhất ở mọi màn hình\n• Thông báo nhẹ tóm tắt khi xong chuyến\n• Không cho đổi tiền tệ của ví đã có giao dịch (tránh sai số dư)",
   "apk": {
-    "arm64-v8a": "DayLog-1.2.2-arm64-v8a.apk",
-    "universal": "DayLog-1.2.2-universal.apk"
+    "arm64-v8a": "DayLog-1.2.3-arm64-v8a.apk",
+    "universal": "DayLog-1.2.3-universal.apk"
   }
 }
