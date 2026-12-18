@@ -1,8 +1,8 @@
 {
-  "version": "1.2.4",
-  "notes": "1.2.4:\n- Không ghép nhầm chuyển ví khi hai bên là hai người/nơi khác nhau.\n- Chuyến tự động kết thúc đúng lúc gửi xe, không cộng đoạn đi bộ sau đó.\n- Tiết kiệm pin hơn khi xe đứng yên lâu (vẫn tự nhận chuyến khi chạy).\n\n• Tự nhận đi xe nhanh hơn khi đi phố: dừng đèn đỏ, kẹt xe hay GPS chập chờn không làm mất nhận diện\n• Chuyến tự động tính từ chỗ bạn xuất phát, không mất đoạn đầu\n• Sửa tay số km của chuyến đi khi GPS ghi lệch, ODO xe tự chỉnh theo\n• Tự nối chuyến khi chỉ dừng ngắn (đổ xăng, chờ đèn) thay vì tách đôi\n• Nút “Gộp với chuyến trước” (có hoàn tác)\n• Chuyến tự động không còn hụt km ở đoạn đầu\n• Thời gian chạy / dừng và tốc độ trung bình khi chạy cho từng chuyến\n• Thống kê di chuyển tháng này so với tháng trước\n• Đặt tên địa điểm (Nhà, Công ty…) áp dụng cho cả các chuyến cũ\n• Chi phí nhiên liệu tính thống nhất ở mọi màn hình\n• Thông báo nhẹ tóm tắt khi xong chuyến\n• Không cho đổi tiền tệ của ví đã có giao dịch (tránh sai số dư)",
+  "version": "1.2.5",
+  "notes": "1.2.5:\n- Chuyến đang ghi không còn mất khi Android tắt app giữa chừng: mở lại sẽ ghi tiếp, hoặc tự lưu nếu đã quá 15 phút.\n- Qua hầm, gầm cầu mất GPS không còn bị cắt đôi chuyến (chờ tới 10 phút trước khi kết thúc).\n- Đứng chờ đèn đỏ không còn cộng thêm km do GPS rung.\n- Xóa hoặc hoàn tác lần đổ xăng thì mức xăng ước tính cũng được trừ/cộng lại.\n\n1.2.4:\n- Không ghép nhầm chuyển ví khi hai bên là hai người/nơi khác nhau.\n- Chuyến tự động kết thúc đúng lúc gửi xe, không cộng đoạn đi bộ sau đó.\n- Tiết kiệm pin hơn khi xe đứng yên lâu (vẫn tự nhận chuyến khi chạy).\n\n• Tự nhận đi xe nhanh hơn khi đi phố: dừng đèn đỏ, kẹt xe hay GPS chập chờn không làm mất nhận diện\n• Chuyến tự động tính từ chỗ bạn xuất phát, không mất đoạn đầu\n• Sửa tay số km của chuyến đi khi GPS ghi lệch, ODO xe tự chỉnh theo\n• Tự nối chuyến khi chỉ dừng ngắn (đổ xăng, chờ đèn) thay vì tách đôi\n• Nút “Gộp với chuyến trước” (có hoàn tác)\n• Chuyến tự động không còn hụt km ở đoạn đầu\n• Thời gian chạy / dừng và tốc độ trung bình khi chạy cho từng chuyến\n• Thống kê di chuyển tháng này so với tháng trước\n• Đặt tên địa điểm (Nhà, Công ty…) áp dụng cho cả các chuyến cũ\n• Chi phí nhiên liệu tính thống nhất ở mọi màn hình\n• Thông báo nhẹ tóm tắt khi xong chuyến\n• Không cho đổi tiền tệ của ví đã có giao dịch (tránh sai số dư)",
   "apk": {
-    "arm64-v8a": "DayLog-1.2.4-arm64-v8a.apk",
-    "universal": "DayLog-1.2.4-universal.apk"
+    "arm64-v8a": "DayLog-1.2.5-arm64-v8a.apk",
+    "universal": "DayLog-1.2.5-universal.apk"
   }
 }
